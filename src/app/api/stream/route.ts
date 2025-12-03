@@ -26,7 +26,6 @@ export async function GET(request: NextRequest) {
     async start(controller) {
       let lastTime = Date.now();
       let elapsedTime = 0;
-      let intervalId: NodeJS.Timeout;
 
       const tick = async () => {
         try {
@@ -49,7 +48,7 @@ export async function GET(request: NextRequest) {
       };
 
       // Start the loop
-      intervalId = setInterval(tick, 1000 / fps);
+      const intervalId = setInterval(tick, 1000 / fps);
 
       // Clean up on cancel
       request.signal.addEventListener("abort", () => {

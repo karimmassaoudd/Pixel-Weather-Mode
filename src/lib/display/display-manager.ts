@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import "server-only";
-import { createCanvas, Canvas } from "canvas";
+import { createCanvas, Canvas } from "@napi-rs/canvas";
 import type {
   DisplayConfig,
   AnimationFrame,

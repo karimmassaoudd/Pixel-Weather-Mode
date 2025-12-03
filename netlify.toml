@@ -1,0 +1,7 @@
+[build]
+  command = "pnpm install --shamefully-hoist && pnpm build"
+  publish = ".next"
+
+[build.environment]
+  NPM_FLAGS = "--legacy-peer-deps"
+  NODE_VERSION = "20"

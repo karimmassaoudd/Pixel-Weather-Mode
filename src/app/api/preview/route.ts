@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createCanvas } from "canvas";
+import { createCanvas } from "@napi-rs/canvas";
 import { animations } from "@/lib/animations";
 
 export async function GET(request: NextRequest) {
